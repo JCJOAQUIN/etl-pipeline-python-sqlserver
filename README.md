@@ -38,6 +38,68 @@ style D fill:#ff7f0e,color:#fff
 style H fill:#2ca02c,color:#fff
 ```
 
+flowchart TB
+
+subgraph Sources
+A1[External APIs]
+A2[Excel Files]
+end
+
+subgraph Extract
+B1[API Client]
+B2[File Reader]
+end
+
+subgraph Transform
+C1[Data Cleaning]
+C2[Column Mapping]
+C3[Normalization]
+C4[Date Parsing]
+end
+
+subgraph Load
+D1[Data Validation]
+D2[TVP Bulk Insert]
+D3[Stored Procedures]
+end
+
+subgraph Storage
+E1[(SQL Server DB)]
+end
+
+subgraph Consumption
+F1[Views]
+F2[Reports / Analytics]
+end
+
+subgraph Observability
+G1[Logging System]
+end
+
+A1 --> B1
+A2 --> B2
+
+B1 --> C1
+B2 --> C1
+
+C1 --> C2
+C2 --> C3
+C3 --> C4
+
+C4 --> D1
+D1 --> D2
+D2 --> D3
+
+D3 --> E1
+
+E1 --> F1
+F1 --> F2
+
+B1 --> G1
+B2 --> G1
+C1 --> G1
+D2 --> G1
+
 ---
 
 ## 📌 Overview
@@ -161,6 +223,36 @@ python main.py
 * Handling heterogeneous data sources
 * Performance optimization
 * Scalable pipeline design
+
+---
+
++--------------------------------------------------+
+|              DATA PIPELINE DASHBOARD             |
++--------------------------------------------------+
+
+📅 Date Range: 2026-01-01 → 2026-01-31
+
+💰 Exchange Rates
+--------------------------------------
+USD/MXN Avg:        17.25
+Max:                17.80
+Min:                16.90
+
+📦 Data Processing
+--------------------------------------
+Records Processed:  125,430
+Errors:             12
+Success Rate:       99.99%
+
+📊 Data Sources
+--------------------------------------
+APIs:               ✔ Connected
+Excel Files:        ✔ Processed
+
+⚙️ Pipeline Status
+--------------------------------------
+Last Run:           SUCCESS
+Duration:           2m 34s
 
 ---
 
