@@ -269,7 +269,7 @@ This project is a **sanitized version of a real-world ETL solution**.
 
 ## 👨‍💻 Author
 
-Carlos Joaquin Vazquez
+Jose Carlos Joaquin Vazquez
 Software Developer | Data Engineering Enthusiast
 
 ---
