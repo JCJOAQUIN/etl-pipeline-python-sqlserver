@@ -278,9 +278,34 @@ Software Developer | Data Engineering Enthusiast
 
 This project demonstrates how to build a production-style ETL pipeline integrating multiple data sources and applying best practices in data engineering.
 
+```markdown
+## 🧪 Environment Setup
 
+1. Create virtual environment:
+```
 
+```bash
+python -m venv venv
+```
 
+```markdown
+2. Activate environment:
+```
+
+```bash
+venv\Scripts\activate
+```
+
+```markdown
+3. Install dependencies:
+```
+
+```markdown
+pip install -r requirements.txt
+```
+
+```markdown
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
+```
