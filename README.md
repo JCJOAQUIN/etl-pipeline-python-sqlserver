@@ -38,6 +38,7 @@ style D fill:#ff7f0e,color:#fff
 style H fill:#2ca02c,color:#fff
 ```
 
+```mermaid
 flowchart TB
 
 subgraph Sources
@@ -99,7 +100,7 @@ B1 --> G1
 B2 --> G1
 C1 --> G1
 D2 --> G1
-
+```
 ---
 
 ## 📌 Overview
